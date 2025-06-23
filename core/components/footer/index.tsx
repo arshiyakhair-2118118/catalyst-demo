@@ -117,6 +117,8 @@ export const Footer = async () => {
   });
 
   return (
+    <div>
+      <h2>smurfit</h2>
     <FooterSection
       contactInformation={contactInformation}
       contactTitle={t('contactUs')}
@@ -128,5 +130,6 @@ export const Footer = async () => {
       sections={streamableSections}
       socialMediaLinks={socialMediaLinks}
     />
+    </div>
   );
 };
